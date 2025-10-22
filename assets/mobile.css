@@ -1,0 +1,15 @@
+
+:root { --accent:#00E0FF; --bg:#0B0F14; --bg2:#111823; --text:#E6F1FF; --muted:#8FA6BC; }
+html, body { background: var(--bg) !important; }
+.block-container { padding-top: .5rem; max-width: 900px; }
+button, .stButton button, .stSelectbox, .stSlider { font-size: 1.05rem !important; }
+.stButton>button { padding: .8rem 1rem; border-radius: 14px; border: 1px solid #133040; background: #0d1b26; color: var(--text); }
+.stButton>button:hover { border-color: var(--accent); box-shadow: 0 0 14px rgba(0,224,255,.25); }
+.big-metric [data-testid="stMetricValue"] { font-size: 1.6rem; }
+.card { background: linear-gradient(180deg,#0f1621,#0b0f14); border:1px solid #1a2633; border-radius: 16px; padding: 12px; }
+hr { border-color:#1a2633; }
+@media (max-width: 460px) {
+  .block-container { padding-left: .5rem; padding-right: .5rem; }
+  h1 { font-size: 1.2rem; }
+  .stSelectbox label, .stTextInput label { font-size: .9rem; }
+}

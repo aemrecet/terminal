@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+yfinance
+pyyaml
+requests
+lxml
+scikit-learn
+joblib
+lightgbm
+finnhub-python
+python-dotenv
+plotly
